@@ -3,6 +3,7 @@
 ## Log in to the VM
 
 ## fetch the lastest code
+`$ git ...`
 
 ## rebuidl the story line and model
 `$ cd workpsace/rasabot`
