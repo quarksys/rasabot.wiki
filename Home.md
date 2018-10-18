@@ -1,6 +1,7 @@
 # How to run the chat bot
 
 ## Log in to the VM
+`$ ssh ...`
 
 ## fetch the lastest code
 `$ git ...`
